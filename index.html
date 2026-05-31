@@ -1,0 +1,1708 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Athian Zahir Rasyid – Mental Health Analysis & Support</title>
+  <meta name="description" content="Athian Zahir Rasyid provides personalized mental health analysis, AI-powered advice, and compassionate support for those seeking help." />
+  <meta property="og:title" content="Athian Zahir Rasyid – Mental Health Analysis" />
+  <meta property="og:description" content="Professional mental health guidance, AI analysis, and compassionate support." />
+  <meta property="og:type" content="website" />
+  <meta name="robots" content="index, follow" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --sky-50: #f0f9ff;
+      --sky-100: #e0f2fe;
+      --sky-200: #bae6fd;
+      --sky-300: #7dd3fc;
+      --sky-400: #38bdf8;
+      --sky-500: #0ea5e9;
+      --sky-600: #0284c7;
+      --sky-700: #0369a1;
+      --sky-800: #075985;
+      --sky-900: #0c4a6e;
+      --white: #ffffff;
+      --gray-50: #f8fafc;
+      --gray-100: #f1f5f9;
+      --gray-200: #e2e8f0;
+      --gray-300: #cbd5e1;
+      --gray-400: #94a3b8;
+      --gray-500: #64748b;
+      --gray-600: #475569;
+      --gray-700: #334155;
+      --gray-800: #1e293b;
+      --gray-900: #0f172a;
+      --font-display: 'Playfair Display', Georgia, serif;
+      --font-body: 'DM Sans', system-ui, sans-serif;
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 22px;
+      --radius-xl: 32px;
+      --shadow-sm: 0 1px 3px rgba(14,165,233,0.08), 0 1px 2px rgba(0,0,0,0.04);
+      --shadow-md: 0 4px 20px rgba(14,165,233,0.12), 0 2px 8px rgba(0,0,0,0.06);
+      --shadow-lg: 0 12px 40px rgba(14,165,233,0.18), 0 4px 16px rgba(0,0,0,0.08);
+      --transition: 0.25s cubic-bezier(0.4,0,0.2,1);
+    }
+    [data-theme="dark"] {
+      --sky-50: #0c2033;
+      --sky-100: #0e2d47;
+      --sky-200: #0f3d5e;
+      --sky-300: #1864a1;
+      --sky-400: #1d8ec4;
+      --sky-500: #38bdf8;
+      --sky-600: #7dd3fc;
+      --sky-700: #bae6fd;
+      --sky-800: #e0f2fe;
+      --sky-900: #f0f9ff;
+      --white: #0f172a;
+      --gray-50: #1e293b;
+      --gray-100: #1a2535;
+      --gray-200: #253347;
+      --gray-300: #334155;
+      --gray-400: #475569;
+      --gray-500: #64748b;
+      --gray-600: #94a3b8;
+      --gray-700: #cbd5e1;
+      --gray-800: #e2e8f0;
+      --gray-900: #f1f5f9;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: var(--font-body);
+      background: var(--white);
+      color: var(--gray-800);
+      line-height: 1.65;
+      transition: background var(--transition), color var(--transition);
+    }
+    /* ---- NAV ---- */
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      background: rgba(255,255,255,0.85);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--sky-100);
+      transition: background var(--transition), border-color var(--transition);
+    }
+    [data-theme="dark"] nav { background: rgba(15,23,42,0.88); border-color: var(--sky-200); }
+    .nav-inner {
+      max-width: 1200px; margin: 0 auto; padding: 0 24px;
+      display: flex; align-items: center; justify-content: space-between;
+      height: 68px;
+    }
+    .nav-logo {
+      font-family: var(--font-display);
+      font-size: 1.35rem; font-weight: 700;
+      color: var(--sky-700); text-decoration: none;
+      letter-spacing: -0.01em;
+    }
+    [data-theme="dark"] .nav-logo { color: var(--sky-500); }
+    .nav-links { display: flex; align-items: center; gap: 6px; list-style: none; }
+    .nav-links a {
+      font-size: 0.88rem; font-weight: 500;
+      color: var(--gray-600); text-decoration: none;
+      padding: 6px 14px; border-radius: 999px;
+      transition: background var(--transition), color var(--transition);
+    }
+    .nav-links a:hover { background: var(--sky-50); color: var(--sky-700); }
+    [data-theme="dark"] .nav-links a { color: var(--gray-600); }
+    [data-theme="dark"] .nav-links a:hover { background: var(--sky-200); color: var(--sky-500); }
+    .nav-actions { display: flex; align-items: center; gap: 10px; }
+    .btn-sm {
+      font-family: var(--font-body); font-size: 0.85rem; font-weight: 600;
+      padding: 8px 20px; border-radius: 999px; border: none; cursor: pointer;
+      transition: all var(--transition);
+    }
+    .btn-outline {
+      background: transparent; color: var(--sky-700);
+      border: 1.5px solid var(--sky-300);
+    }
+    .btn-outline:hover { background: var(--sky-50); border-color: var(--sky-500); }
+    [data-theme="dark"] .btn-outline { color: var(--sky-500); border-color: var(--sky-400); }
+    [data-theme="dark"] .btn-outline:hover { background: var(--sky-200); }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--sky-500), var(--sky-700));
+      color: #fff; box-shadow: 0 2px 12px rgba(14,165,233,0.4);
+    }
+    .btn-primary:hover { transform: translateY(-1px); box-shadow: 0 4px 20px rgba(14,165,233,0.55); }
+    .theme-toggle {
+      background: none; border: 1.5px solid var(--gray-200); border-radius: 999px;
+      width: 38px; height: 38px; cursor: pointer; font-size: 1.1rem;
+      display: flex; align-items: center; justify-content: center;
+      transition: border-color var(--transition), background var(--transition);
+      color: var(--gray-600);
+    }
+    .theme-toggle:hover { background: var(--sky-50); border-color: var(--sky-300); }
+    .hamburger { display: none; background: none; border: none; cursor: pointer; padding: 6px; }
+    .hamburger span { display: block; width: 22px; height: 2px; background: var(--gray-700); margin: 4px 0; border-radius: 2px; transition: all 0.3s; }
+    .mobile-menu {
+      display: none; flex-direction: column; gap: 4px;
+      padding: 16px 24px 20px; border-top: 1px solid var(--sky-100);
+      background: var(--white);
+    }
+    .mobile-menu.open { display: flex; }
+    .mobile-menu a { font-size: 0.95rem; font-weight: 500; color: var(--gray-700); text-decoration: none; padding: 10px 0; border-bottom: 1px solid var(--gray-100); }
+    @media (max-width: 768px) {
+      .nav-links, .nav-actions { display: none; }
+      .hamburger { display: flex; flex-direction: column; }
+    }
+    /* ---- HERO ---- */
+    .hero {
+      min-height: 100vh;
+      background: linear-gradient(160deg, var(--white) 0%, var(--sky-50) 40%, var(--sky-100) 100%);
+      display: flex; align-items: center; justify-content: center;
+      text-align: center; padding: 120px 24px 80px;
+      position: relative; overflow: hidden;
+    }
+    .hero-bg-blob {
+      position: absolute; border-radius: 50%;
+      background: radial-gradient(circle, var(--sky-200) 0%, transparent 70%);
+      opacity: 0.5; pointer-events: none;
+    }
+    .hero-bg-blob.b1 { width: 600px; height: 600px; top: -200px; right: -150px; }
+    .hero-bg-blob.b2 { width: 400px; height: 400px; bottom: -100px; left: -100px; }
+    .hero-content { position: relative; z-index: 1; max-width: 760px; }
+    .hero-badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: var(--sky-100); color: var(--sky-700);
+      font-size: 0.8rem; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase;
+      padding: 6px 18px; border-radius: 999px; margin-bottom: 28px;
+      border: 1px solid var(--sky-200);
+      animation: fadeInDown 0.7s ease both;
+    }
+    [data-theme="dark"] .hero-badge { background: var(--sky-100); color: var(--sky-600); border-color: var(--sky-200); }
+    .hero-badge-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--sky-500); animation: pulse 2s infinite; }
+    @keyframes pulse { 0%,100%{opacity:1;transform:scale(1)} 50%{opacity:0.5;transform:scale(1.4)} }
+    .hero h1 {
+      font-family: var(--font-display);
+      font-size: clamp(2.4rem, 6vw, 4.2rem); font-weight: 700;
+      line-height: 1.12; color: var(--gray-900);
+      margin-bottom: 22px;
+      animation: fadeInUp 0.7s 0.1s ease both;
+    }
+    [data-theme="dark"] .hero h1 { color: var(--gray-900); }
+    .hero h1 span { color: var(--sky-600); }
+    .hero-subtitle {
+      font-size: 1.12rem; color: var(--gray-500); max-width: 560px; margin: 0 auto 40px;
+      animation: fadeInUp 0.7s 0.2s ease both;
+    }
+    .hero-cta { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; animation: fadeInUp 0.7s 0.3s ease both; }
+    .btn-lg {
+      font-family: var(--font-body); font-size: 1rem; font-weight: 600;
+      padding: 14px 32px; border-radius: 999px; border: none; cursor: pointer;
+      transition: all var(--transition); text-decoration: none; display: inline-flex; align-items: center; gap: 8px;
+    }
+    .btn-lg.primary {
+      background: linear-gradient(135deg, var(--sky-500), var(--sky-700));
+      color: #fff; box-shadow: 0 4px 24px rgba(14,165,233,0.45);
+    }
+    .btn-lg.primary:hover { transform: translateY(-2px); box-shadow: 0 8px 32px rgba(14,165,233,0.6); }
+    .btn-lg.secondary {
+      background: var(--white); color: var(--sky-700);
+      border: 1.5px solid var(--sky-300); box-shadow: var(--shadow-sm);
+    }
+    .btn-lg.secondary:hover { background: var(--sky-50); transform: translateY(-1px); }
+    [data-theme="dark"] .btn-lg.secondary { background: var(--gray-50); border-color: var(--sky-400); }
+    .hero-stats {
+      display: flex; gap: 48px; justify-content: center; margin-top: 60px;
+      animation: fadeInUp 0.7s 0.4s ease both;
+    }
+    .stat-item { text-align: center; }
+    .stat-number { font-family: var(--font-display); font-size: 2.2rem; font-weight: 700; color: var(--sky-700); line-height: 1; }
+    [data-theme="dark"] .stat-number { color: var(--sky-500); }
+    .stat-label { font-size: 0.82rem; color: var(--gray-400); margin-top: 4px; }
+    @keyframes fadeInDown { from { opacity:0; transform:translateY(-16px); } to { opacity:1; transform:translateY(0); } }
+    @keyframes fadeInUp { from { opacity:0; transform:translateY(20px); } to { opacity:1; transform:translateY(0); } }
+    /* ---- SECTIONS ---- */
+    section { padding: 96px 24px; }
+    .section-inner { max-width: 1200px; margin: 0 auto; }
+    .section-label {
+      font-size: 0.78rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase;
+      color: var(--sky-600); margin-bottom: 14px;
+    }
+    [data-theme="dark"] .section-label { color: var(--sky-500); }
+    .section-title {
+      font-family: var(--font-display); font-size: clamp(1.8rem, 4vw, 2.8rem); font-weight: 700;
+      color: var(--gray-900); line-height: 1.2; margin-bottom: 18px;
+    }
+    [data-theme="dark"] .section-title { color: var(--gray-900); }
+    .section-desc { font-size: 1.05rem; color: var(--gray-500); max-width: 560px; }
+    .text-center { text-align: center; }
+    .text-center .section-desc { margin: 0 auto; }
+    /* ---- SERVICES ---- */
+    .services-bg { background: var(--gray-50); }
+    [data-theme="dark"] .services-bg { background: var(--gray-100); }
+    .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; margin-top: 56px; }
+    .service-card {
+      background: var(--white); border-radius: var(--radius-lg);
+      padding: 32px 28px; border: 1px solid var(--sky-100);
+      box-shadow: var(--shadow-sm); transition: transform var(--transition), box-shadow var(--transition);
+      position: relative; overflow: hidden;
+    }
+    [data-theme="dark"] .service-card { background: var(--gray-50); border-color: var(--sky-200); }
+    .service-card::before {
+      content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px;
+      background: linear-gradient(90deg, var(--sky-400), var(--sky-600));
+      transform: scaleX(0); transform-origin: left; transition: transform var(--transition);
+    }
+    .service-card:hover::before { transform: scaleX(1); }
+    .service-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
+    .service-icon {
+      width: 52px; height: 52px; border-radius: var(--radius-md);
+      background: linear-gradient(135deg, var(--sky-100), var(--sky-200));
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.5rem; margin-bottom: 20px;
+    }
+    [data-theme="dark"] .service-icon { background: var(--sky-100); }
+    .service-card h3 { font-family: var(--font-display); font-size: 1.2rem; font-weight: 700; color: var(--gray-800); margin-bottom: 10px; }
+    [data-theme="dark"] .service-card h3 { color: var(--gray-800); }
+    .service-card p { font-size: 0.92rem; color: var(--gray-500); line-height: 1.7; }
+    /* ---- AI ANALYSIS (MAIN FEATURE) ---- */
+    .analysis-section { background: linear-gradient(160deg, var(--sky-50), var(--white)); }
+    [data-theme="dark"] .analysis-section { background: linear-gradient(160deg, var(--sky-100), var(--white)); }
+    .analysis-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; margin-top: 0; }
+    @media (max-width: 900px) { .analysis-layout { grid-template-columns: 1fr; } }
+    .analysis-chat-window {
+      background: var(--white); border-radius: var(--radius-xl);
+      box-shadow: var(--shadow-lg); border: 1px solid var(--sky-100);
+      overflow: hidden;
+    }
+    [data-theme="dark"] .analysis-chat-window { background: var(--gray-50); border-color: var(--sky-200); }
+    .chat-header {
+      background: linear-gradient(135deg, var(--sky-500), var(--sky-700));
+      padding: 18px 24px; display: flex; align-items: center; gap: 12px;
+    }
+    .chat-avatar {
+      width: 38px; height: 38px; border-radius: 50%;
+      background: rgba(255,255,255,0.25); display: flex; align-items: center; justify-content: center;
+      font-size: 1.1rem;
+    }
+    .chat-header-info h4 { color: #fff; font-size: 0.95rem; font-weight: 600; }
+    .chat-header-info p { color: rgba(255,255,255,0.75); font-size: 0.78rem; }
+    .chat-online { display: flex; align-items: center; gap: 5px; font-size: 0.75rem; color: rgba(255,255,255,0.8); margin-left: auto; }
+    .chat-online-dot { width: 7px; height: 7px; background: #4ade80; border-radius: 50%; animation: pulse 2s infinite; }
+    .chat-messages { padding: 20px; min-height: 280px; max-height: 380px; overflow-y: auto; display: flex; flex-direction: column; gap: 14px; }
+    .chat-messages::-webkit-scrollbar { width: 4px; }
+    .chat-messages::-webkit-scrollbar-track { background: transparent; }
+    .chat-messages::-webkit-scrollbar-thumb { background: var(--sky-200); border-radius: 4px; }
+    .msg { max-width: 82%; animation: msgIn 0.3s ease; }
+    @keyframes msgIn { from { opacity:0; transform:translateY(8px); } to { opacity:1; transform:translateY(0); } }
+    .msg-bot { align-self: flex-start; }
+    .msg-user { align-self: flex-end; }
+    .msg-bubble {
+      padding: 12px 16px; border-radius: var(--radius-md);
+      font-size: 0.88rem; line-height: 1.6;
+    }
+    .msg-bot .msg-bubble { background: var(--sky-50); color: var(--gray-700); border: 1px solid var(--sky-100); border-bottom-left-radius: 4px; }
+    [data-theme="dark"] .msg-bot .msg-bubble { background: var(--sky-100); color: var(--gray-700); border-color: var(--sky-200); }
+    .msg-user .msg-bubble { background: linear-gradient(135deg, var(--sky-500), var(--sky-600)); color: #fff; border-bottom-right-radius: 4px; }
+    .msg-time { font-size: 0.72rem; color: var(--gray-400); margin-top: 4px; }
+    .msg-bot .msg-time { padding-left: 4px; }
+    .msg-user .msg-time { text-align: right; padding-right: 4px; }
+    .typing-indicator { display: flex; gap: 4px; padding: 12px 16px; background: var(--sky-50); border-radius: var(--radius-md); border: 1px solid var(--sky-100); width: fit-content; }
+    [data-theme="dark"] .typing-indicator { background: var(--sky-100); border-color: var(--sky-200); }
+    .typing-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--sky-400); animation: typingDot 1.2s infinite; }
+    .typing-dot:nth-child(2) { animation-delay: 0.2s; }
+    .typing-dot:nth-child(3) { animation-delay: 0.4s; }
+    @keyframes typingDot { 0%,80%,100%{transform:scale(0.8);opacity:0.4} 40%{transform:scale(1.1);opacity:1} }
+    .chat-input-area { padding: 16px 20px; border-top: 1px solid var(--sky-100); display: flex; gap: 10px; align-items: flex-end; }
+    [data-theme="dark"] .chat-input-area { border-color: var(--sky-200); }
+    #chat-input {
+      flex: 1; font-family: var(--font-body); font-size: 0.9rem;
+      border: 1.5px solid var(--gray-200); border-radius: var(--radius-md);
+      padding: 10px 16px; resize: none; min-height: 44px; max-height: 120px;
+      background: var(--white); color: var(--gray-800);
+      transition: border-color var(--transition), box-shadow var(--transition);
+      outline: none;
+    }
+    [data-theme="dark"] #chat-input { background: var(--gray-50); border-color: var(--sky-200); color: var(--gray-800); }
+    #chat-input:focus { border-color: var(--sky-400); box-shadow: 0 0 0 3px rgba(14,165,233,0.12); }
+    #chat-input::placeholder { color: var(--gray-400); }
+    .send-btn {
+      width: 44px; height: 44px; border-radius: 50%; border: none; cursor: pointer;
+      background: linear-gradient(135deg, var(--sky-500), var(--sky-700));
+      color: #fff; font-size: 1.1rem; display: flex; align-items: center; justify-content: center;
+      transition: transform var(--transition), box-shadow var(--transition); flex-shrink: 0;
+    }
+    .send-btn:hover { transform: scale(1.08); box-shadow: 0 4px 16px rgba(14,165,233,0.5); }
+    .send-btn:disabled { opacity: 0.5; cursor: not-allowed; transform: none; }
+    /* ---- ABOUT ---- */
+    .about-layout { display: grid; grid-template-columns: 1fr 1.4fr; gap: 64px; align-items: center; }
+    @media (max-width: 900px) { .about-layout { grid-template-columns: 1fr; } }
+    .about-visual {
+      background: linear-gradient(145deg, var(--sky-100), var(--sky-200));
+      border-radius: var(--radius-xl); padding: 48px 40px;
+      text-align: center; position: relative; overflow: hidden;
+    }
+    .about-visual-inner { position: relative; z-index: 1; }
+    .about-avatar-ring {
+      width: 120px; height: 120px; border-radius: 50%; margin: 0 auto 20px;
+      background: linear-gradient(135deg, var(--sky-500), var(--sky-700));
+      display: flex; align-items: center; justify-content: center; font-size: 3rem;
+      box-shadow: 0 8px 32px rgba(14,165,233,0.4);
+    }
+    .about-name { font-family: var(--font-display); font-size: 1.4rem; font-weight: 700; color: var(--sky-800); }
+    [data-theme="dark"] .about-name { color: var(--sky-800); }
+    .about-role { font-size: 0.88rem; color: var(--sky-600); margin-top: 4px; }
+    .about-badges { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-top: 16px; }
+    .badge {
+      font-size: 0.75rem; font-weight: 600;
+      background: rgba(255,255,255,0.7); color: var(--sky-800);
+      padding: 5px 12px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.5);
+    }
+    .about-content .section-desc { margin-bottom: 24px; }
+    .about-features { display: flex; flex-direction: column; gap: 16px; margin-top: 28px; }
+    .about-feature { display: flex; gap: 16px; align-items: flex-start; }
+    .about-feature-icon {
+      width: 40px; height: 40px; border-radius: var(--radius-sm);
+      background: var(--sky-100); display: flex; align-items: center; justify-content: center;
+      font-size: 1.1rem; flex-shrink: 0;
+    }
+    [data-theme="dark"] .about-feature-icon { background: var(--sky-200); }
+    .about-feature-text h4 { font-size: 0.95rem; font-weight: 600; color: var(--gray-800); margin-bottom: 3px; }
+    .about-feature-text p { font-size: 0.86rem; color: var(--gray-500); }
+    [data-theme="dark"] .about-feature-text h4 { color: var(--gray-800); }
+    /* ---- PRICING ---- */
+    .pricing-bg { background: var(--gray-50); }
+    [data-theme="dark"] .pricing-bg { background: var(--gray-100); }
+    .pricing-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; margin-top: 56px; }
+    .pricing-card {
+      background: var(--white); border-radius: var(--radius-xl);
+      padding: 36px 32px; border: 1.5px solid var(--sky-100);
+      box-shadow: var(--shadow-sm); transition: transform var(--transition), box-shadow var(--transition);
+    }
+    [data-theme="dark"] .pricing-card { background: var(--gray-50); border-color: var(--sky-200); }
+    .pricing-card.featured {
+      border-color: var(--sky-400);
+      box-shadow: var(--shadow-lg), 0 0 0 1px var(--sky-300);
+      position: relative;
+    }
+    .pricing-badge {
+      position: absolute; top: -13px; left: 50%; transform: translateX(-50%);
+      background: linear-gradient(135deg, var(--sky-500), var(--sky-700));
+      color: #fff; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.08em;
+      text-transform: uppercase; padding: 5px 20px; border-radius: 999px;
+    }
+    .pricing-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
+    .pricing-name { font-size: 0.82rem; font-weight: 600; color: var(--sky-600); letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 8px; }
+    [data-theme="dark"] .pricing-name { color: var(--sky-500); }
+    .pricing-amount { display: flex; align-items: baseline; gap: 4px; margin-bottom: 6px; }
+    .pricing-currency { font-size: 1.4rem; font-weight: 700; color: var(--gray-700); }
+    .pricing-number { font-family: var(--font-display); font-size: 3rem; font-weight: 700; color: var(--gray-900); line-height: 1; }
+    [data-theme="dark"] .pricing-number { color: var(--gray-900); }
+    .pricing-period { font-size: 0.85rem; color: var(--gray-400); }
+    .pricing-desc { font-size: 0.87rem; color: var(--gray-500); margin-bottom: 28px; }
+    .pricing-features { list-style: none; display: flex; flex-direction: column; gap: 12px; margin-bottom: 32px; }
+    .pricing-features li { display: flex; align-items: center; gap: 10px; font-size: 0.9rem; color: var(--gray-700); }
+    [data-theme="dark"] .pricing-features li { color: var(--gray-700); }
+    .pricing-check { color: var(--sky-500); font-size: 1rem; flex-shrink: 0; }
+    .pricing-x { color: var(--gray-300); font-size: 1rem; flex-shrink: 0; }
+    .btn-full { width: 100%; font-family: var(--font-body); font-size: 0.95rem; font-weight: 600; padding: 13px 24px; border-radius: 999px; border: none; cursor: pointer; transition: all var(--transition); }
+    .btn-full.outline { background: transparent; color: var(--sky-600); border: 1.5px solid var(--sky-300); }
+    .btn-full.outline:hover { background: var(--sky-50); }
+    [data-theme="dark"] .btn-full.outline { color: var(--sky-500); border-color: var(--sky-400); }
+    .btn-full.solid { background: linear-gradient(135deg, var(--sky-500), var(--sky-700)); color: #fff; box-shadow: 0 4px 20px rgba(14,165,233,0.4); }
+    .btn-full.solid:hover { box-shadow: 0 6px 28px rgba(14,165,233,0.6); transform: translateY(-1px); }
+    /* ---- FAQ ---- */
+    .faq-list { max-width: 720px; margin: 56px auto 0; display: flex; flex-direction: column; gap: 12px; }
+    .faq-item {
+      background: var(--white); border: 1px solid var(--sky-100); border-radius: var(--radius-md);
+      overflow: hidden; transition: box-shadow var(--transition);
+    }
+    [data-theme="dark"] .faq-item { background: var(--gray-50); border-color: var(--sky-200); }
+    .faq-item:hover { box-shadow: var(--shadow-sm); }
+    .faq-question {
+      padding: 20px 24px; display: flex; justify-content: space-between; align-items: center;
+      cursor: pointer; font-weight: 600; font-size: 0.95rem; color: var(--gray-800);
+      transition: background var(--transition);
+    }
+    [data-theme="dark"] .faq-question { color: var(--gray-800); }
+    .faq-question:hover { background: var(--sky-50); }
+    .faq-chevron { font-size: 1.1rem; transition: transform 0.3s; color: var(--sky-500); flex-shrink: 0; margin-left: 12px; }
+    .faq-item.open .faq-chevron { transform: rotate(180deg); }
+    .faq-answer { max-height: 0; overflow: hidden; transition: max-height 0.4s cubic-bezier(0.4,0,0.2,1); }
+    .faq-item.open .faq-answer { max-height: 300px; }
+    .faq-answer-inner { padding: 0 24px 20px; font-size: 0.9rem; color: var(--gray-500); line-height: 1.75; }
+    /* ---- BLOG ---- */
+    .blog-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; margin-top: 56px; }
+    .blog-card {
+      background: var(--white); border-radius: var(--radius-lg);
+      border: 1px solid var(--sky-100); overflow: hidden;
+      box-shadow: var(--shadow-sm); transition: transform var(--transition), box-shadow var(--transition);
+      text-decoration: none;
+    }
+    [data-theme="dark"] .blog-card { background: var(--gray-50); border-color: var(--sky-200); }
+    .blog-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
+    .blog-thumb {
+      height: 180px; display: flex; align-items: center; justify-content: center;
+      font-size: 3rem;
+    }
+    .blog-thumb.sky { background: linear-gradient(135deg, var(--sky-100), var(--sky-200)); }
+    .blog-thumb.light { background: linear-gradient(135deg, #f0fdf4, #dcfce7); }
+    .blog-thumb.warm { background: linear-gradient(135deg, #fef9c3, #fef3c7); }
+    .blog-body { padding: 22px; }
+    .blog-tag { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--sky-600); margin-bottom: 8px; }
+    .blog-title { font-family: var(--font-display); font-size: 1.1rem; font-weight: 700; color: var(--gray-800); margin-bottom: 8px; line-height: 1.35; }
+    [data-theme="dark"] .blog-title { color: var(--gray-800); }
+    .blog-excerpt { font-size: 0.86rem; color: var(--gray-500); line-height: 1.65; margin-bottom: 14px; }
+    .blog-meta { font-size: 0.78rem; color: var(--gray-400); }
+    /* ---- CONTACT ---- */
+    .contact-layout { display: grid; grid-template-columns: 1fr 1.2fr; gap: 64px; margin-top: 56px; }
+    @media (max-width: 900px) { .contact-layout { grid-template-columns: 1fr; } }
+    .contact-info { display: flex; flex-direction: column; gap: 24px; }
+    .contact-item { display: flex; gap: 16px; align-items: flex-start; }
+    .contact-icon {
+      width: 46px; height: 46px; border-radius: var(--radius-sm);
+      background: var(--sky-100); display: flex; align-items: center; justify-content: center;
+      font-size: 1.2rem; flex-shrink: 0;
+    }
+    [data-theme="dark"] .contact-icon { background: var(--sky-200); }
+    .contact-item h4 { font-size: 0.88rem; font-weight: 600; color: var(--gray-700); margin-bottom: 2px; }
+    .contact-item p { font-size: 0.9rem; color: var(--gray-500); }
+    [data-theme="dark"] .contact-item h4, [data-theme="dark"] .contact-item p { color: var(--gray-600); }
+    .contact-form { background: var(--white); border: 1px solid var(--sky-100); border-radius: var(--radius-xl); padding: 40px; box-shadow: var(--shadow-md); }
+    [data-theme="dark"] .contact-form { background: var(--gray-50); border-color: var(--sky-200); }
+    .form-group { margin-bottom: 20px; }
+    .form-label { display: block; font-size: 0.85rem; font-weight: 600; color: var(--gray-700); margin-bottom: 7px; }
+    [data-theme="dark"] .form-label { color: var(--gray-700); }
+    .form-input {
+      width: 100%; font-family: var(--font-body); font-size: 0.92rem;
+      border: 1.5px solid var(--gray-200); border-radius: var(--radius-sm);
+      padding: 11px 16px; background: var(--white); color: var(--gray-800);
+      transition: border-color var(--transition), box-shadow var(--transition); outline: none;
+    }
+    [data-theme="dark"] .form-input { background: var(--gray-50); border-color: var(--sky-200); color: var(--gray-800); }
+    .form-input:focus { border-color: var(--sky-400); box-shadow: 0 0 0 3px rgba(14,165,233,0.12); }
+    .form-input::placeholder { color: var(--gray-400); }
+    textarea.form-input { resize: vertical; min-height: 120px; }
+    .form-success { background: #f0fdf4; border: 1px solid #86efac; border-radius: var(--radius-md); padding: 14px 18px; color: #166534; font-size: 0.9rem; font-weight: 500; display: none; }
+    /* ---- TESTIMONIALS ---- */
+    .testimonials-bg { background: linear-gradient(160deg, var(--sky-50), var(--white)); }
+    [data-theme="dark"] .testimonials-bg { background: linear-gradient(160deg, var(--sky-100), var(--white)); }
+    .testimonials-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; margin-top: 56px; }
+    .testimonial-card {
+      background: var(--white); border-radius: var(--radius-lg); padding: 28px;
+      border: 1px solid var(--sky-100); box-shadow: var(--shadow-sm);
+    }
+    [data-theme="dark"] .testimonial-card { background: var(--gray-50); border-color: var(--sky-200); }
+    .testimonial-stars { color: #f59e0b; font-size: 0.9rem; margin-bottom: 12px; }
+    .testimonial-text { font-size: 0.92rem; color: var(--gray-600); line-height: 1.75; margin-bottom: 20px; font-style: italic; }
+    [data-theme="dark"] .testimonial-text { color: var(--gray-600); }
+    .testimonial-author { display: flex; align-items: center; gap: 12px; }
+    .testimonial-avatar { width: 40px; height: 40px; border-radius: 50%; background: linear-gradient(135deg, var(--sky-400), var(--sky-600)); display: flex; align-items: center; justify-content: center; color: #fff; font-weight: 700; font-size: 0.88rem; }
+    .testimonial-name { font-size: 0.9rem; font-weight: 600; color: var(--gray-800); }
+    [data-theme="dark"] .testimonial-name { color: var(--gray-800); }
+    .testimonial-role { font-size: 0.78rem; color: var(--gray-400); }
+    /* ---- AUTH MODAL ---- */
+    .modal-overlay {
+      position: fixed; inset: 0; background: rgba(15,23,42,0.6); backdrop-filter: blur(4px);
+      z-index: 1000; display: none; align-items: center; justify-content: center; padding: 24px;
+    }
+    .modal-overlay.open { display: flex; }
+    .modal {
+      background: var(--white); border-radius: var(--radius-xl); padding: 44px 40px;
+      max-width: 440px; width: 100%; box-shadow: var(--shadow-lg);
+      border: 1px solid var(--sky-100); animation: modalIn 0.35s cubic-bezier(0.34,1.56,0.64,1);
+      position: relative;
+    }
+    [data-theme="dark"] .modal { background: var(--gray-50); border-color: var(--sky-200); }
+    @keyframes modalIn { from { opacity:0; transform:scale(0.9) translateY(20px); } to { opacity:1; transform:scale(1) translateY(0); } }
+    .modal-close {
+      position: absolute; top: 18px; right: 18px; background: var(--gray-100); border: none;
+      width: 32px; height: 32px; border-radius: 50%; cursor: pointer; font-size: 1rem;
+      display: flex; align-items: center; justify-content: center; color: var(--gray-500);
+      transition: background var(--transition);
+    }
+    .modal-close:hover { background: var(--sky-100); color: var(--sky-700); }
+    .modal-logo { font-family: var(--font-display); font-size: 1.2rem; font-weight: 700; color: var(--sky-700); margin-bottom: 8px; }
+    [data-theme="dark"] .modal-logo { color: var(--sky-500); }
+    .modal-title { font-family: var(--font-display); font-size: 1.6rem; font-weight: 700; color: var(--gray-900); margin-bottom: 6px; }
+    [data-theme="dark"] .modal-title { color: var(--gray-900); }
+    .modal-subtitle { font-size: 0.88rem; color: var(--gray-400); margin-bottom: 28px; }
+    .modal-tabs { display: flex; gap: 4px; background: var(--gray-100); border-radius: var(--radius-sm); padding: 4px; margin-bottom: 28px; }
+    [data-theme="dark"] .modal-tabs { background: var(--gray-200); }
+    .modal-tab { flex: 1; font-family: var(--font-body); font-size: 0.88rem; font-weight: 600; padding: 8px; border: none; cursor: pointer; border-radius: 6px; background: transparent; color: var(--gray-500); transition: all var(--transition); }
+    .modal-tab.active { background: var(--white); color: var(--sky-700); box-shadow: var(--shadow-sm); }
+    [data-theme="dark"] .modal-tab.active { background: var(--gray-50); color: var(--sky-500); }
+    .modal-footer { text-align: center; margin-top: 20px; font-size: 0.83rem; color: var(--gray-400); }
+    .modal-footer a { color: var(--sky-600); text-decoration: none; font-weight: 500; }
+    /* ---- DASHBOARD ---- */
+    #dashboard-section { display: none; }
+    .dashboard-header {
+      background: linear-gradient(135deg, var(--sky-500), var(--sky-700));
+      padding: 36px 24px; color: #fff;
+      margin-top: 68px;
+    }
+    .dashboard-header-inner { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; }
+    .dashboard-header h2 { font-family: var(--font-display); font-size: 1.7rem; font-weight: 700; }
+    .dashboard-header p { font-size: 0.9rem; opacity: 0.8; margin-top: 4px; }
+    .dashboard-grid { max-width: 1200px; margin: 0 auto; padding: 40px 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+    .dash-card {
+      background: var(--white); border-radius: var(--radius-lg); padding: 24px;
+      border: 1px solid var(--sky-100); box-shadow: var(--shadow-sm);
+    }
+    [data-theme="dark"] .dash-card { background: var(--gray-50); border-color: var(--sky-200); }
+    .dash-card-label { font-size: 0.8rem; font-weight: 600; color: var(--gray-400); text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 8px; }
+    .dash-card-value { font-family: var(--font-display); font-size: 2rem; font-weight: 700; color: var(--sky-700); }
+    [data-theme="dark"] .dash-card-value { color: var(--sky-500); }
+    .dash-card-sub { font-size: 0.82rem; color: var(--gray-400); margin-top: 4px; }
+    /* ---- FOOTER ---- */
+    footer { background: var(--gray-900); color: var(--gray-400); padding: 64px 24px 32px; }
+    [data-theme="dark"] footer { background: #050c16; }
+    .footer-inner { max-width: 1200px; margin: 0 auto; }
+    .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 48px; margin-bottom: 48px; }
+    @media (max-width: 768px) { .footer-grid { grid-template-columns: 1fr 1fr; gap: 32px; } }
+    @media (max-width: 480px) { .footer-grid { grid-template-columns: 1fr; } }
+    .footer-brand .footer-logo { font-family: var(--font-display); font-size: 1.4rem; font-weight: 700; color: var(--white); margin-bottom: 12px; }
+    [data-theme="dark"] footer .footer-logo { color: #f1f5f9; }
+    .footer-brand p { font-size: 0.88rem; line-height: 1.75; margin-bottom: 20px; color: var(--gray-500); }
+    .footer-social { display: flex; gap: 10px; }
+    .social-link {
+      width: 36px; height: 36px; border-radius: var(--radius-sm);
+      background: var(--gray-800); color: var(--gray-400);
+      display: flex; align-items: center; justify-content: center; font-size: 0.9rem;
+      text-decoration: none; transition: background var(--transition), color var(--transition);
+    }
+    .social-link:hover { background: var(--sky-700); color: #fff; }
+    .footer-col h4 { font-size: 0.82rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gray-300); margin-bottom: 18px; }
+    [data-theme="dark"] .footer-col h4 { color: #c8d5e6; }
+    .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+    .footer-col a { font-size: 0.88rem; color: var(--gray-500); text-decoration: none; transition: color var(--transition); }
+    .footer-col a:hover { color: var(--sky-400); }
+    .footer-bottom { border-top: 1px solid var(--gray-800); padding-top: 28px; display: flex; justify-content: space-between; align-items: center; flex-wrap: gap-16px; gap: 16px; }
+    .footer-bottom p { font-size: 0.82rem; }
+    .footer-links { display: flex; gap: 20px; }
+    .footer-links a { font-size: 0.82rem; color: var(--gray-500); text-decoration: none; }
+    .footer-links a:hover { color: var(--sky-400); }
+    /* ---- UTIL ---- */
+    .crisis-banner {
+      background: linear-gradient(135deg, #fef3c7, #fde68a);
+      border: 1px solid #f59e0b; border-radius: var(--radius-md);
+      padding: 16px 20px; margin-bottom: 32px;
+      display: flex; align-items: flex-start; gap: 14px;
+    }
+    .crisis-banner-icon { font-size: 1.4rem; flex-shrink: 0; }
+    .crisis-banner-text h4 { font-size: 0.9rem; font-weight: 700; color: #92400e; margin-bottom: 4px; }
+    .crisis-banner-text p { font-size: 0.84rem; color: #78350f; line-height: 1.5; }
+    .notification-toast {
+      position: fixed; bottom: 24px; right: 24px; z-index: 9999;
+      background: var(--sky-700); color: #fff; border-radius: var(--radius-md);
+      padding: 14px 20px; font-size: 0.88rem; font-weight: 500;
+      box-shadow: var(--shadow-lg); transform: translateY(80px); opacity: 0;
+      transition: all 0.4s cubic-bezier(0.34,1.56,0.64,1); max-width: 320px;
+    }
+    .notification-toast.show { transform: translateY(0); opacity: 1; }
+    /* ---- PROFILE PAGE ---- */
+    #profile-section { display: none; padding: 40px 24px; max-width: 700px; margin: 68px auto 0; }
+    .profile-card {
+      background: var(--white); border: 1px solid var(--sky-100); border-radius: var(--radius-xl);
+      padding: 40px; box-shadow: var(--shadow-md);
+    }
+    [data-theme="dark"] .profile-card { background: var(--gray-50); border-color: var(--sky-200); }
+    /* ---- PRIVACY & TERMS ---- */
+    #legal-section { display: none; padding: 100px 24px 80px; }
+    .legal-inner { max-width: 720px; margin: 0 auto; }
+    .legal-inner h1 { font-family: var(--font-display); font-size: 2.2rem; font-weight: 700; color: var(--gray-900); margin-bottom: 8px; }
+    [data-theme="dark"] .legal-inner h1 { color: var(--gray-900); }
+    .legal-inner .lead { font-size: 1rem; color: var(--gray-500); margin-bottom: 40px; }
+    .legal-inner h2 { font-family: var(--font-display); font-size: 1.3rem; font-weight: 700; color: var(--gray-800); margin: 32px 0 12px; }
+    [data-theme="dark"] .legal-inner h2 { color: var(--gray-800); }
+    .legal-inner p { font-size: 0.92rem; color: var(--gray-600); line-height: 1.8; margin-bottom: 14px; }
+    [data-theme="dark"] .legal-inner p { color: var(--gray-600); }
+    /* ---- RESPONSIVE ---- */
+    @media (max-width: 600px) {
+      .hero-stats { gap: 24px; }
+      .stat-number { font-size: 1.7rem; }
+      section { padding: 64px 20px; }
+      .contact-form { padding: 28px 20px; }
+      .modal { padding: 32px 24px; }
+    }
+  </style>
+</head>
+<body>
+  <!-- NAV -->
+  <nav role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo" onclick="showPage('home')">Athian Zahir Rasyid</a>
+      <ul class="nav-links" role="list">
+        <li><a href="#" onclick="showPage('home');return false;">Home</a></li>
+        <li><a href="#" onclick="showPage('about');return false;">About</a></li>
+        <li><a href="#" onclick="showPage('services');return false;">Services</a></li>
+        <li><a href="#" onclick="showPage('pricing');return false;">Pricing</a></li>
+        <li><a href="#" onclick="showPage('blog');return false;">Blog</a></li>
+        <li><a href="#" onclick="showPage('faq');return false;">FAQ</a></li>
+        <li><a href="#" onclick="showPage('contact');return false;">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle dark mode" title="Toggle theme">🌙</button>
+        <button class="btn-sm btn-outline" onclick="openModal('login')">Sign In</button>
+        <button class="btn-sm btn-primary" onclick="openModal('signup')">Get Started</button>
+      </div>
+      <button class="hamburger" onclick="toggleMobile()" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobile-menu">
+      <a href="#" onclick="showPage('home');toggleMobile();return false;">Home</a>
+      <a href="#" onclick="showPage('about');toggleMobile();return false;">About</a>
+      <a href="#" onclick="showPage('services');toggleMobile();return false;">Services</a>
+      <a href="#" onclick="showPage('pricing');toggleMobile();return false;">Pricing</a>
+      <a href="#" onclick="showPage('blog');toggleMobile();return false;">Blog</a>
+      <a href="#" onclick="showPage('faq');toggleMobile();return false;">FAQ</a>
+      <a href="#" onclick="showPage('contact');toggleMobile();return false;">Contact</a>
+      <a href="#" onclick="openModal('login');toggleMobile();return false;">Sign In</a>
+      <a href="#" onclick="openModal('signup');toggleMobile();return false;">Get Started Free</a>
+    </div>
+  </nav>
+
+  <!-- ====== MAIN PAGES ====== -->
+  <main id="main-content">
+
+  <!-- HOME PAGE -->
+  <div id="page-home">
+    <!-- HERO -->
+    <section class="hero" id="home" aria-label="Hero">
+      <div class="hero-bg-blob b1"></div>
+      <div class="hero-bg-blob b2"></div>
+      <div class="hero-content">
+        <div class="hero-badge"><span class="hero-badge-dot"></span> AI-Powered Mental Health Support</div>
+        <h1>Your Mind Deserves<br><span>Expert Care</span> & Clarity</h1>
+        <p class="hero-subtitle">Athian Zahir Rasyid combines compassionate human understanding with intelligent AI analysis to help you navigate mental health challenges with confidence.</p>
+        <div class="hero-cta">
+          <button class="btn-lg primary" onclick="scrollToAnalysis()">🧠 Start Free Analysis</button>
+          <button class="btn-lg secondary" onclick="showPage('about')">Learn More →</button>
+        </div>
+        <div class="hero-stats" role="list">
+          <div class="stat-item" role="listitem">
+            <div class="stat-number">12K+</div>
+            <div class="stat-label">People Helped</div>
+          </div>
+          <div class="stat-item" role="listitem">
+            <div class="stat-number">98%</div>
+            <div class="stat-label">Satisfaction Rate</div>
+          </div>
+          <div class="stat-item" role="listitem">
+            <div class="stat-number">24/7</div>
+            <div class="stat-label">Available</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES OVERVIEW -->
+    <section class="services-bg" id="services" aria-labelledby="services-title">
+      <div class="section-inner">
+        <div class="text-center">
+          <p class="section-label">What We Offer</p>
+          <h2 class="section-title" id="services-title">Comprehensive Mental Health Services</h2>
+          <p class="section-desc">From AI-powered analysis to guided mindfulness — every tool you need on your healing journey.</p>
+        </div>
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="service-icon">🧠</div>
+            <h3>AI Mental Health Analysis</h3>
+            <p>Share how you're feeling and receive intelligent, compassionate insights powered by advanced AI that understands the nuance of mental health.</p>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">🧘</div>
+            <h3>Mindfulness & Meditation</h3>
+            <p>Guided exercises for anxiety, stress, and sleep — personalized to your current emotional state and availability.</p>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">📊</div>
+            <h3>Mood Tracking & Insights</h3>
+            <p>Track your emotional patterns over time and gain data-driven insights into your mental health journey and progress.</p>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">💬</div>
+            <h3>CBT-Based Exercises</h3>
+            <p>Structured cognitive behavioral therapy exercises adapted from evidence-based practices to help reframe negative thoughts.</p>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">🌙</div>
+            <h3>Sleep & Anxiety Support</h3>
+            <p>Targeted programs for improving sleep quality and managing anxiety through proven relaxation and coping techniques.</p>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">🤝</div>
+            <h3>Community & Resources</h3>
+            <p>Access a curated library of articles, crisis resources, and a supportive community of people on similar journeys.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- AI ANALYSIS FEATURE -->
+    <section class="analysis-section" id="analysis" aria-labelledby="analysis-title">
+      <div class="section-inner">
+        <div class="analysis-layout">
+          <div>
+            <p class="section-label">Core Feature</p>
+            <h2 class="section-title" id="analysis-title">Talk to Our AI Mental Health Advisor</h2>
+            <p class="section-desc">Describe what you're going through — our AI listens with empathy and provides thoughtful, evidence-informed guidance. Available anytime, completely confidential.</p>
+            <div class="crisis-banner" role="alert">
+              <div class="crisis-banner-icon">⚠️</div>
+              <div class="crisis-banner-text">
+                <h4>In Crisis? Please Reach Out Immediately</h4>
+                <p>If you're in crisis or danger, contact the <strong>Crisis Text Line</strong> (text HOME to 741741) or call <strong>988</strong> (Suicide & Crisis Lifeline). This AI is not a substitute for emergency care.</p>
+              </div>
+            </div>
+            <div class="about-features">
+              <div class="about-feature">
+                <div class="about-feature-icon">🔒</div>
+                <div class="about-feature-text">
+                  <h4>100% Private & Confidential</h4>
+                  <p>Your conversations are encrypted and never shared.</p>
+                </div>
+              </div>
+              <div class="about-feature">
+                <div class="about-feature-icon">⚡</div>
+                <div class="about-feature-text">
+                  <h4>Instant, Thoughtful Responses</h4>
+                  <p>No waiting — receive compassionate guidance within seconds.</p>
+                </div>
+              </div>
+              <div class="about-feature">
+                <div class="about-feature-icon">🌍</div>
+                <div class="about-feature-text">
+                  <h4>Evidence-Based Approaches</h4>
+                  <p>Grounded in CBT, mindfulness, and clinical psychology research.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div>
+            <div class="analysis-chat-window" role="region" aria-label="AI Chat Interface">
+              <div class="chat-header">
+                <div class="chat-avatar">🧠</div>
+                <div class="chat-header-info">
+                  <h4>Athian AI Advisor</h4>
+                  <p>Mental Health Support</p>
+                </div>
+                <div class="chat-online"><span class="chat-online-dot"></span> Online</div>
+              </div>
+              <div class="chat-messages" id="chat-messages" aria-live="polite" aria-label="Chat messages">
+                <div class="msg msg-bot">
+                  <div class="msg-bubble">Hello, I'm here for you. 💙 This is a safe, confidential space. How are you feeling today? Please share as much or as little as you'd like.</div>
+                  <div class="msg-time">Just now · Athian AI</div>
+                </div>
+              </div>
+              <div class="chat-input-area">
+                <textarea id="chat-input" placeholder="Share how you're feeling..." rows="1" aria-label="Type your message" onkeydown="handleChatKey(event)" oninput="autoResize(this)"></textarea>
+                <button class="send-btn" id="send-btn" onclick="sendMessage()" aria-label="Send message">➤</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials-bg" aria-labelledby="testimonials-title">
+      <div class="section-inner">
+        <div class="text-center">
+          <p class="section-label">Real Stories</p>
+          <h2 class="section-title" id="testimonials-title">Lives Changed, Journeys Supported</h2>
+          <p class="section-desc">Thousands of people have found clarity, comfort, and practical tools through our platform.</p>
+        </div>
+        <div class="testimonials-grid">
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">"I was skeptical about AI mental health support, but the conversations felt genuinely understanding. It helped me identify anxiety patterns I had never noticed before."</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">SA</div>
+              <div>
+                <div class="testimonial-name">Sarah A.</div>
+                <div class="testimonial-role">Anxiety management · 6 months</div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">"The CBT exercises in the app are practical and actually doable. My therapist even commented how much more self-aware I've become since I started using this."</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">MK</div>
+              <div>
+                <div class="testimonial-name">Marcus K.</div>
+                <div class="testimonial-role">Depression support · 4 months</div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">"Having 24/7 access to support was a game-changer for me. Late-night anxiety spirals no longer feel so isolating — I can always reach out and get help."</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">LP</div>
+              <div>
+                <div class="testimonial-name">Lila P.</div>
+                <div class="testimonial-role">Stress & sleep · 3 months</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div><!-- /page-home -->
+
+  <!-- ABOUT PAGE -->
+  <div id="page-about" style="display:none; padding-top:68px;">
+    <section>
+      <div class="section-inner">
+        <div class="about-layout">
+          <div class="about-visual">
+            <div class="about-visual-inner">
+              <div class="about-avatar-ring">🧠</div>
+              <div class="about-name">Athian Zahir Rasyid</div>
+              <div class="about-role">Mental Health Analysis Platform</div>
+              <div class="about-badges">
+                <span class="badge">🎓 Evidence-Based</span>
+                <span class="badge">🔒 HIPAA-Aware</span>
+                <span class="badge">💙 Trauma-Informed</span>
+                <span class="badge">🌍 24/7 Access</span>
+              </div>
+            </div>
+          </div>
+          <div class="about-content">
+            <p class="section-label">Our Story</p>
+            <h2 class="section-title">Built With Compassion, Backed by Science</h2>
+            <p class="section-desc">Athian Zahir Rasyid was founded on a simple belief: everyone deserves access to quality mental health support, regardless of geography, schedule, or financial means.</p>
+            <p class="section-desc" style="margin-top:14px;">We combine the warmth of human-centered design with the power of modern AI to provide a mental health companion that is always available, never judgmental, and deeply committed to your wellbeing.</p>
+            <div class="about-features">
+              <div class="about-feature">
+                <div class="about-feature-icon">🌱</div>
+                <div class="about-feature-text">
+                  <h4>Holistic Approach</h4>
+                  <p>We address mental, emotional, and behavioral dimensions of wellbeing together.</p>
+                </div>
+              </div>
+              <div class="about-feature">
+                <div class="about-feature-icon">📚</div>
+                <div class="about-feature-text">
+                  <h4>Research-Backed Methods</h4>
+                  <p>All our tools are grounded in peer-reviewed psychological research and clinical guidelines.</p>
+                </div>
+              </div>
+              <div class="about-feature">
+                <div class="about-feature-icon">🤝</div>
+                <div class="about-feature-text">
+                  <h4>Ethical AI Commitment</h4>
+                  <p>We are transparent about our AI's limitations and always encourage professional care when needed.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- PRICING PAGE -->
+  <div id="page-pricing" style="display:none; padding-top:68px;">
+    <section class="pricing-bg">
+      <div class="section-inner">
+        <div class="text-center">
+          <p class="section-label">Simple Pricing</p>
+          <h2 class="section-title">Invest in Your Mental Health</h2>
+          <p class="section-desc">Transparent pricing with no hidden fees. Start free, upgrade when you're ready.</p>
+        </div>
+        <div class="pricing-grid">
+          <div class="pricing-card">
+            <div class="pricing-name">Free</div>
+            <div class="pricing-amount"><span class="pricing-currency">$</span><span class="pricing-number">0</span><span class="pricing-period">/mo</span></div>
+            <p class="pricing-desc">Perfect for exploring your mental wellness journey.</p>
+            <ul class="pricing-features">
+              <li><span class="pricing-check">✓</span> 5 AI conversations/month</li>
+              <li><span class="pricing-check">✓</span> Basic mood tracking</li>
+              <li><span class="pricing-check">✓</span> 3 mindfulness exercises</li>
+              <li><span class="pricing-check">✓</span> Crisis resources access</li>
+              <li><span class="pricing-x">✗</span> Advanced analysis</li>
+              <li><span class="pricing-x">✗</span> CBT exercises</li>
+              <li><span class="pricing-x">✗</span> Progress reports</li>
+            </ul>
+            <button class="btn-full outline" onclick="openModal('signup')">Get Started Free</button>
+          </div>
+          <div class="pricing-card featured">
+            <div class="pricing-badge">Most Popular</div>
+            <div class="pricing-name">Growth</div>
+            <div class="pricing-amount"><span class="pricing-currency">$</span><span class="pricing-number">19</span><span class="pricing-period">/mo</span></div>
+            <p class="pricing-desc">For those committed to their mental health journey.</p>
+            <ul class="pricing-features">
+              <li><span class="pricing-check">✓</span> Unlimited AI conversations</li>
+              <li><span class="pricing-check">✓</span> Full mood tracking & insights</li>
+              <li><span class="pricing-check">✓</span> All mindfulness exercises</li>
+              <li><span class="pricing-check">✓</span> Complete CBT library</li>
+              <li><span class="pricing-check">✓</span> Weekly progress reports</li>
+              <li><span class="pricing-check">✓</span> Sleep & anxiety programs</li>
+              <li><span class="pricing-x">✗</span> Priority support</li>
+            </ul>
+            <button class="btn-full solid" onclick="openModal('signup')">Start 14-Day Free Trial</button>
+          </div>
+          <div class="pricing-card">
+            <div class="pricing-name">Premium</div>
+            <div class="pricing-amount"><span class="pricing-currency">$</span><span class="pricing-number">39</span><span class="pricing-period">/mo</span></div>
+            <p class="pricing-desc">The complete mental health toolkit for deep transformation.</p>
+            <ul class="pricing-features">
+              <li><span class="pricing-check">✓</span> Everything in Growth</li>
+              <li><span class="pricing-check">✓</span> Priority response queue</li>
+              <li><span class="pricing-check">✓</span> Advanced emotion analysis</li>
+              <li><span class="pricing-check">✓</span> Custom wellness programs</li>
+              <li><span class="pricing-check">✓</span> Monthly 1-on-1 consultation</li>
+              <li><span class="pricing-check">✓</span> Family account (3 users)</li>
+              <li><span class="pricing-check">✓</span> API access for apps</li>
+            </ul>
+            <button class="btn-full outline" onclick="openModal('signup')">Start Premium Trial</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- BLOG PAGE -->
+  <div id="page-blog" style="display:none; padding-top:68px;">
+    <section>
+      <div class="section-inner">
+        <div class="text-center">
+          <p class="section-label">Resources & Insights</p>
+          <h2 class="section-title">Mental Health Blog</h2>
+          <p class="section-desc">Evidence-based articles and guides from our team of mental health advocates and researchers.</p>
+        </div>
+        <div class="blog-grid">
+          <a class="blog-card" href="#" onclick="return false;">
+            <div class="blog-thumb sky">🧘</div>
+            <div class="blog-body">
+              <div class="blog-tag">Anxiety</div>
+              <h3 class="blog-title">5 CBT Techniques for Managing Daily Anxiety</h3>
+              <p class="blog-excerpt">Cognitive Behavioral Therapy offers practical tools you can use right now to challenge anxious thoughts and find calm.</p>
+              <div class="blog-meta">May 28, 2026 · 7 min read</div>
+            </div>
+          </a>
+          <a class="blog-card" href="#" onclick="return false;">
+            <div class="blog-thumb light">😴</div>
+            <div class="blog-body">
+              <div class="blog-tag">Sleep</div>
+              <h3 class="blog-title">How Poor Sleep Fuels Mental Health Struggles</h3>
+              <p class="blog-excerpt">The bidirectional relationship between sleep and mental health is stronger than most people realize. Here's what science says.</p>
+              <div class="blog-meta">May 20, 2026 · 6 min read</div>
+            </div>
+          </a>
+          <a class="blog-card" href="#" onclick="return false;">
+            <div class="blog-thumb warm">💛</div>
+            <div class="blog-body">
+              <div class="blog-tag">Mindfulness</div>
+              <h3 class="blog-title">A Beginner's Guide to Mindfulness Meditation</h3>
+              <p class="blog-excerpt">You don't need hours or a special place. Here's how to build a mindfulness practice that actually sticks in a busy life.</p>
+              <div class="blog-meta">May 12, 2026 · 8 min read</div>
+            </div>
+          </a>
+          <a class="blog-card" href="#" onclick="return false;">
+            <div class="blog-thumb sky">💬</div>
+            <div class="blog-body">
+              <div class="blog-tag">Relationships</div>
+              <h3 class="blog-title">Setting Healthy Emotional Boundaries</h3>
+              <p class="blog-excerpt">Boundaries protect your mental health and improve your relationships. Learn how to identify, communicate, and maintain them.</p>
+              <div class="blog-meta">May 5, 2026 · 5 min read</div>
+            </div>
+          </a>
+          <a class="blog-card" href="#" onclick="return false;">
+            <div class="blog-thumb light">🌱</div>
+            <div class="blog-body">
+              <div class="blog-tag">Depression</div>
+              <h3 class="blog-title">Behavioral Activation: Moving Through Low Moods</h3>
+              <p class="blog-excerpt">When depression makes everything feel pointless, small actions can break the cycle. Here's a step-by-step approach.</p>
+              <div class="blog-meta">Apr 28, 2026 · 9 min read</div>
+            </div>
+          </a>
+          <a class="blog-card" href="#" onclick="return false;">
+            <div class="blog-thumb warm">🧠</div>
+            <div class="blog-body">
+              <div class="blog-tag">AI & Mental Health</div>
+              <h3 class="blog-title">Can AI Support Your Mental Health Journey?</h3>
+              <p class="blog-excerpt">An honest look at what AI can and cannot do in mental health — and how to use it as a healthy complement to professional care.</p>
+              <div class="blog-meta">Apr 18, 2026 · 10 min read</div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- FAQ PAGE -->
+  <div id="page-faq" style="display:none; padding-top:68px;">
+    <section>
+      <div class="section-inner">
+        <div class="text-center">
+          <p class="section-label">Help Center</p>
+          <h2 class="section-title">Frequently Asked Questions</h2>
+          <p class="section-desc">Find answers to common questions about our platform, privacy, and how we can help.</p>
+        </div>
+        <div class="faq-list" id="faq-list">
+          <div class="faq-item">
+            <div class="faq-question" onclick="toggleFaq(this)" role="button" tabindex="0" aria-expanded="false">
+              Is this a replacement for professional therapy?
+              <span class="faq-chevron" aria-hidden="true">▾</span>
+            </div>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">No — Athian Zahir Rasyid is a supportive tool, not a replacement for professional mental health care. We are designed to complement therapy, provide between-session support, and offer accessible resources. If you are experiencing a mental health crisis, please contact a licensed professional or call 988 immediately.</div>
+            </div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question" onclick="toggleFaq(this)" role="button" tabindex="0" aria-expanded="false">
+              How is my data kept private?
+              <span class="faq-chevron" aria-hidden="true">▾</span>
+            </div>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">All conversations are end-to-end encrypted. We do not sell your data to third parties. You can delete your account and all associated data at any time. Our practices comply with GDPR and relevant privacy standards. See our Privacy Policy for full details.</div>
+            </div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question" onclick="toggleFaq(this)" role="button" tabindex="0" aria-expanded="false">
+              How does the AI analysis work?
+              <span class="faq-chevron" aria-hidden="true">▾</span>
+            </div>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">Our AI is powered by advanced language models trained to understand emotional nuance and mental health contexts. It draws on evidence-based frameworks including CBT, mindfulness, and positive psychology to provide thoughtful, personalized responses. The AI is transparent about its limitations and will always recommend professional help when appropriate.</div>
+            </div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question" onclick="toggleFaq(this)" role="button" tabindex="0" aria-expanded="false">
+              Can I cancel my subscription at any time?
+              <span class="faq-chevron" aria-hidden="true">▾</span>
+            </div>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">Yes, absolutely. You can cancel your subscription at any time from your account settings with no cancellation fees. You will retain access to your paid plan until the end of your current billing period.</div>
+            </div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question" onclick="toggleFaq(this)" role="button" tabindex="0" aria-expanded="false">
+              Is this suitable for children or teenagers?
+              <span class="faq-chevron" aria-hidden="true">▾</span>
+            </div>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">Our platform is designed for adults (18+). Teenagers may use the platform with parental consent and supervision. We strongly recommend that minors experiencing mental health challenges work with a licensed child or adolescent psychologist.</div>
+            </div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question" onclick="toggleFaq(this)" role="button" tabindex="0" aria-expanded="false">
+              What languages does the AI support?
+              <span class="faq-chevron" aria-hidden="true">▾</span>
+            </div>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">The AI supports conversations in over 25 languages including English, Spanish, French, German, Portuguese, Arabic, Indonesian, and more. Language support is continuously expanding.</div>
+            </div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question" onclick="toggleFaq(this)" role="button" tabindex="0" aria-expanded="false">
+              What happens if I'm in a crisis during a conversation?
+              <span class="faq-chevron" aria-hidden="true">▾</span>
+            </div>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">Our AI is trained to recognize crisis situations and will immediately provide emergency resources including the 988 Suicide & Crisis Lifeline, Crisis Text Line, and local emergency services. The AI will never engage in extended conversations about self-harm and will always prioritize connecting you to immediate professional help.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- CONTACT PAGE -->
+  <div id="page-contact" style="display:none; padding-top:68px;">
+    <section>
+      <div class="section-inner">
+        <div class="text-center">
+          <p class="section-label">Get In Touch</p>
+          <h2 class="section-title">We're Here For You</h2>
+          <p class="section-desc">Have a question, feedback, or need support? Our team responds within 24 hours.</p>
+        </div>
+        <div class="contact-layout">
+          <div class="contact-info">
+            <div class="contact-item">
+              <div class="contact-icon">📧</div>
+              <div>
+                <h4>Email Support</h4>
+                <p>support@athianzahir.com</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">📱</div>
+              <div>
+                <h4>Phone Support (Premium)</h4>
+                <p>+62 812-3456-7890</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">🕐</div>
+              <div>
+                <h4>Response Time</h4>
+                <p>Within 24 hours (free), Within 2 hours (premium)</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">🌍</div>
+              <div>
+                <h4>Location</h4>
+                <p>Bandung, West Java, Indonesia</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">🚨</div>
+              <div>
+                <h4>Crisis Support</h4>
+                <p>Into The Light Indonesia: 119 ext 8<br>Crisis Text Line: text HOME to 741741</p>
+              </div>
+            </div>
+          </div>
+          <div class="contact-form">
+            <h3 style="font-family:var(--font-display);font-size:1.3rem;font-weight:700;color:var(--gray-800);margin-bottom:24px;">Send Us a Message</h3>
+            <div id="form-success" class="form-success">✅ Your message has been sent! We'll respond within 24 hours.</div>
+            <div class="form-group">
+              <label class="form-label" for="contact-name">Full Name</label>
+              <input type="text" id="contact-name" class="form-input" placeholder="Your full name" autocomplete="name" />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="contact-email">Email Address</label>
+              <input type="email" id="contact-email" class="form-input" placeholder="your@email.com" autocomplete="email" />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="contact-subject">Subject</label>
+              <input type="text" id="contact-subject" class="form-input" placeholder="How can we help?" />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="contact-message">Message</label>
+              <textarea id="contact-message" class="form-input" rows="5" placeholder="Tell us more about your question or concern..."></textarea>
+            </div>
+            <button class="btn-full solid" onclick="submitContactForm()" style="margin-top:8px;">Send Message →</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- PRIVACY POLICY PAGE -->
+  <div id="page-privacy" style="display:none;">
+    <div class="legal-inner" style="padding:100px 24px 80px;max-width:720px;margin:0 auto;">
+      <h1>Privacy Policy</h1>
+      <p class="lead">Last updated: May 31, 2026</p>
+      <h2>1. Information We Collect</h2>
+      <p>We collect information you provide directly to us, such as when you create an account, use our AI conversation features, or contact us. This includes your name, email address, and conversation data.</p>
+      <h2>2. How We Use Your Information</h2>
+      <p>We use the information to provide and improve our services, personalize your experience, and communicate with you. We never sell your personal data to third parties for advertising purposes.</p>
+      <h2>3. Data Security</h2>
+      <p>We implement industry-standard encryption (AES-256 at rest, TLS 1.3 in transit) to protect your data. Conversation data is stored in isolated, encrypted databases with strict access controls.</p>
+      <h2>4. AI Conversations</h2>
+      <p>Conversations with our AI are used solely to provide you with responses and improve our service quality. You may delete your conversation history at any time from your account settings.</p>
+      <h2>5. Your Rights</h2>
+      <p>You have the right to access, correct, or delete your personal data at any time. To exercise these rights, contact us at privacy@athianzahir.com. We will respond within 30 days.</p>
+      <h2>6. Contact Us</h2>
+      <p>If you have questions about this Privacy Policy, please contact our Privacy Team at privacy@athianzahir.com.</p>
+    </div>
+  </div>
+
+  <!-- TERMS OF SERVICE PAGE -->
+  <div id="page-terms" style="display:none;">
+    <div class="legal-inner" style="padding:100px 24px 80px;max-width:720px;margin:0 auto;">
+      <h1>Terms of Service</h1>
+      <p class="lead">Last updated: May 31, 2026</p>
+      <h2>1. Acceptance of Terms</h2>
+      <p>By accessing and using Athian Zahir Rasyid's mental health platform, you accept and agree to be bound by these Terms of Service.</p>
+      <h2>2. Not a Medical Service</h2>
+      <p>Our platform provides supportive mental health information and AI-powered conversation. It is NOT a medical service, clinical therapy, or crisis intervention service. Always consult a licensed mental health professional for diagnosis and treatment.</p>
+      <h2>3. User Responsibilities</h2>
+      <p>You agree to use our platform responsibly, to provide accurate information, and to not use the service to harm yourself or others. You must be 18 years or older to use this platform without parental consent.</p>
+      <h2>4. Intellectual Property</h2>
+      <p>All content on this platform, including AI responses, articles, and tools, is the intellectual property of Athian Zahir Rasyid. You may not reproduce or distribute content without written permission.</p>
+      <h2>5. Limitation of Liability</h2>
+      <p>We are not liable for any decisions made based on AI-generated advice. Our platform is a supportive tool only. In case of mental health emergencies, contact emergency services or call 988 immediately.</p>
+      <h2>6. Contact</h2>
+      <p>Questions about our Terms of Service can be directed to legal@athianzahir.com.</p>
+    </div>
+  </div>
+
+  <!-- DASHBOARD (shown after login) -->
+  <div id="dashboard-section">
+    <div class="dashboard-header">
+      <div class="dashboard-header-inner">
+        <div>
+          <h2>Welcome back, <span id="user-name-display">User</span> 👋</h2>
+          <p>Here's your mental wellness overview</p>
+        </div>
+        <div style="display:flex;gap:10px;align-items:center;">
+          <button class="btn-sm btn-outline" style="background:rgba(255,255,255,0.15);border-color:rgba(255,255,255,0.3);color:#fff;" onclick="showPage('profile')">My Profile</button>
+          <button class="btn-sm btn-outline" style="background:rgba(255,255,255,0.15);border-color:rgba(255,255,255,0.3);color:#fff;" onclick="logout()">Sign Out</button>
+        </div>
+      </div>
+    </div>
+    <div class="dashboard-grid">
+      <div class="dash-card">
+        <div class="dash-card-label">Conversations</div>
+        <div class="dash-card-value" id="dash-convos">7</div>
+        <div class="dash-card-sub">This month</div>
+      </div>
+      <div class="dash-card">
+        <div class="dash-card-label">Mood Streak</div>
+        <div class="dash-card-value">12 days</div>
+        <div class="dash-card-sub">Keep it going!</div>
+      </div>
+      <div class="dash-card">
+        <div class="dash-card-label">Exercises Done</div>
+        <div class="dash-card-value">23</div>
+        <div class="dash-card-sub">CBT & mindfulness</div>
+      </div>
+      <div class="dash-card">
+        <div class="dash-card-label">Avg. Mood Score</div>
+        <div class="dash-card-value">7.4/10</div>
+        <div class="dash-card-sub">↑ +0.8 from last week</div>
+      </div>
+    </div>
+    <div style="max-width:1200px;margin:0 auto;padding:0 24px 60px;">
+      <h3 style="font-family:var(--font-display);font-size:1.4rem;font-weight:700;color:var(--gray-800);margin-bottom:20px;">Continue Your Journey</h3>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;">
+        <div class="service-card" style="cursor:pointer;" onclick="scrollToAnalysis()">
+          <div class="service-icon">🧠</div>
+          <h3>Start AI Session</h3>
+          <p>Talk to our AI advisor about how you're feeling today.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">📊</div>
+          <h3>Log Today's Mood</h3>
+          <p>Track your emotional state and build your wellness insights.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🧘</div>
+          <h3>5-Minute Mindfulness</h3>
+          <p>A quick breathing exercise to ground you in the present moment.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PROFILE PAGE -->
+  <div id="profile-section">
+    <div class="profile-card">
+      <h2 style="font-family:var(--font-display);font-size:1.6rem;font-weight:700;color:var(--gray-900);margin-bottom:24px;">My Profile</h2>
+      <div class="form-group">
+        <label class="form-label" for="profile-name">Display Name</label>
+        <input type="text" id="profile-name" class="form-input" value="" />
+      </div>
+      <div class="form-group">
+        <label class="form-label" for="profile-email">Email Address</label>
+        <input type="email" id="profile-email" class="form-input" value="" />
+      </div>
+      <div class="form-group">
+        <label class="form-label" for="profile-plan">Current Plan</label>
+        <input type="text" id="profile-plan" class="form-input" value="Free Plan" readonly style="background:var(--gray-100);cursor:not-allowed;" />
+      </div>
+      <div style="display:flex;gap:12px;margin-top:8px;flex-wrap:wrap;">
+        <button class="btn-full solid" style="max-width:180px;" onclick="saveProfile()">Save Changes</button>
+        <button class="btn-full outline" style="max-width:180px;" onclick="showPage('pricing')">Upgrade Plan</button>
+        <button class="btn-sm btn-outline" style="margin-left:auto;color:#dc2626;border-color:#fca5a5;" onclick="if(confirm('Delete your account? This cannot be undone.'))logout()">Delete Account</button>
+      </div>
+    </div>
+  </div>
+
+  </main><!-- /main-content -->
+
+  <!-- FOOTER -->
+  <footer id="site-footer">
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">Athian Zahir Rasyid</div>
+          <p>Your compassionate AI-powered companion for mental health analysis, support, and growth. Available 24/7, completely confidential.</p>
+          <div class="footer-social">
+            <a class="social-link" href="#" aria-label="Twitter" onclick="return false;">𝕏</a>
+            <a class="social-link" href="#" aria-label="Instagram" onclick="return false;">📸</a>
+            <a class="social-link" href="#" aria-label="LinkedIn" onclick="return false;">in</a>
+            <a class="social-link" href="#" aria-label="YouTube" onclick="return false;">▶</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Platform</h4>
+          <ul>
+            <li><a href="#" onclick="showPage('home');return false;">Home</a></li>
+            <li><a href="#" onclick="showPage('about');return false;">About</a></li>
+            <li><a href="#" onclick="showPage('services');return false;">Services</a></li>
+            <li><a href="#" onclick="showPage('pricing');return false;">Pricing</a></li>
+            <li><a href="#" onclick="showPage('blog');return false;">Blog</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#" onclick="showPage('faq');return false;">FAQ</a></li>
+            <li><a href="#" onclick="showPage('contact');return false;">Contact Us</a></li>
+            <li><a href="#" onclick="return false;">Help Center</a></li>
+            <li><a href="#" onclick="return false;">Crisis Resources</a></li>
+            <li><a href="#" onclick="return false;">Accessibility</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="#" onclick="showPage('privacy');return false;">Privacy Policy</a></li>
+            <li><a href="#" onclick="showPage('terms');return false;">Terms of Service</a></li>
+            <li><a href="#" onclick="return false;">Cookie Policy</a></li>
+            <li><a href="#" onclick="return false;">HIPAA Notice</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Athian Zahir Rasyid. All rights reserved. Not a medical service.</p>
+        <div class="footer-links">
+          <a href="#" onclick="showPage('privacy');return false;">Privacy</a>
+          <a href="#" onclick="showPage('terms');return false;">Terms</a>
+          <a href="#" onclick="showPage('contact');return false;">Contact</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- AUTH MODAL -->
+  <div class="modal-overlay" id="auth-modal" onclick="closeModalOutside(event)" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal">
+      <button class="modal-close" onclick="closeModal()" aria-label="Close">✕</button>
+      <div class="modal-logo">Athian Zahir Rasyid</div>
+      <h2 class="modal-title" id="modal-title">Welcome Back</h2>
+      <p class="modal-subtitle">Your mental wellness journey continues here.</p>
+      <div class="modal-tabs">
+        <button class="modal-tab active" id="tab-login" onclick="switchTab('login')">Sign In</button>
+        <button class="modal-tab" id="tab-signup" onclick="switchTab('signup')">Create Account</button>
+      </div>
+      <div id="login-form">
+        <div class="form-group">
+          <label class="form-label" for="login-email">Email Address</label>
+          <input type="email" id="login-email" class="form-input" placeholder="your@email.com" autocomplete="email" />
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="login-password">Password</label>
+          <input type="password" id="login-password" class="form-input" placeholder="••••••••" autocomplete="current-password" />
+        </div>
+        <button class="btn-full solid" onclick="handleLogin()" style="margin-bottom:12px;">Sign In →</button>
+        <p style="text-align:center;font-size:0.82rem;color:var(--gray-400);">
+          <a href="#" onclick="showResetForm();return false;" style="color:var(--sky-600);font-weight:500;">Forgot your password?</a>
+        </p>
+      </div>
+      <div id="signup-form" style="display:none;">
+        <div class="form-group">
+          <label class="form-label" for="signup-name">Full Name</label>
+          <input type="text" id="signup-name" class="form-input" placeholder="Your full name" autocomplete="name" />
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="signup-email">Email Address</label>
+          <input type="email" id="signup-email" class="form-input" placeholder="your@email.com" autocomplete="email" />
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="signup-password">Password</label>
+          <input type="password" id="signup-password" class="form-input" placeholder="Min. 8 characters" autocomplete="new-password" />
+        </div>
+        <div class="form-group" style="display:flex;align-items:flex-start;gap:10px;">
+          <input type="checkbox" id="signup-terms" style="margin-top:3px;flex-shrink:0;accent-color:var(--sky-500);" />
+          <label for="signup-terms" style="font-size:0.82rem;color:var(--gray-500);">I agree to the <a href="#" onclick="closeModal();showPage('terms');return false;" style="color:var(--sky-600);">Terms of Service</a> and <a href="#" onclick="closeModal();showPage('privacy');return false;" style="color:var(--sky-600);">Privacy Policy</a></label>
+        </div>
+        <button class="btn-full solid" onclick="handleSignup()">Create Free Account →</button>
+      </div>
+      <div id="reset-form" style="display:none;">
+        <p style="font-size:0.88rem;color:var(--gray-500);margin-bottom:20px;">Enter your email and we'll send you a reset link.</p>
+        <div class="form-group">
+          <label class="form-label" for="reset-email">Email Address</label>
+          <input type="email" id="reset-email" class="form-input" placeholder="your@email.com" />
+        </div>
+        <button class="btn-full solid" onclick="handleReset()">Send Reset Link →</button>
+        <p style="text-align:center;margin-top:12px;"><a href="#" onclick="switchTab('login');return false;" style="font-size:0.82rem;color:var(--sky-600);">← Back to sign in</a></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- NOTIFICATION TOAST -->
+  <div class="notification-toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    // ===== STATE =====
+    let currentUser = null;
+    let chatHistory = [];
+    let isLoading = false;
+
+    // ===== THEME =====
+    const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+    let isDark = localStorage.getItem('theme') === 'dark' || (localStorage.getItem('theme') === null && prefersDark);
+    function applyTheme() {
+      document.documentElement.setAttribute('data-theme', isDark ? 'dark' : 'light');
+      document.querySelector('.theme-toggle').textContent = isDark ? '☀️' : '🌙';
+    }
+    function toggleTheme() {
+      isDark = !isDark;
+      localStorage.setItem('theme', isDark ? 'dark' : 'light');
+      applyTheme();
+    }
+    applyTheme();
+
+    // ===== PAGES =====
+    const allPages = ['home','about','pricing','blog','faq','contact','privacy','terms'];
+    const pageDivs = {
+      home:'page-home', about:'page-about', services:'page-home',
+      pricing:'page-pricing', blog:'page-blog', faq:'page-faq',
+      contact:'page-contact', privacy:'page-privacy', terms:'page-terms'
+    };
+    function showPage(name) {
+      // Hide all
+      allPages.forEach(p => {
+        const el = document.getElementById('page-' + p);
+        if (el) el.style.display = 'none';
+      });
+      document.getElementById('dashboard-section').style.display = 'none';
+      document.getElementById('profile-section').style.display = 'none';
+      const divId = pageDivs[name] || ('page-' + name);
+      const el = document.getElementById(divId);
+      if (el) { el.style.display = 'block'; window.scrollTo(0,0); }
+      if (name === 'services') {
+        setTimeout(() => {
+          const s = document.getElementById('services');
+          if (s) s.scrollIntoView({behavior:'smooth'});
+        }, 100);
+      }
+      if (name === 'profile' && currentUser) {
+        document.getElementById('profile-section').style.display = 'block';
+        document.getElementById('page-home').style.display = 'none';
+        document.getElementById('profile-name').value = currentUser.name;
+        document.getElementById('profile-email').value = currentUser.email;
+      }
+    }
+
+    // ===== MOBILE MENU =====
+    function toggleMobile() {
+      const m = document.getElementById('mobile-menu');
+      m.classList.toggle('open');
+    }
+
+    // ===== MODAL =====
+    function openModal(tab) {
+      document.getElementById('auth-modal').classList.add('open');
+      switchTab(tab);
+    }
+    function closeModal() {
+      document.getElementById('auth-modal').classList.remove('open');
+    }
+    function closeModalOutside(e) {
+      if (e.target === document.getElementById('auth-modal')) closeModal();
+    }
+    function switchTab(tab) {
+      document.getElementById('login-form').style.display = tab === 'login' ? 'block' : 'none';
+      document.getElementById('signup-form').style.display = tab === 'signup' ? 'block' : 'none';
+      document.getElementById('reset-form').style.display = 'none';
+      document.getElementById('tab-login').classList.toggle('active', tab === 'login');
+      document.getElementById('tab-signup').classList.toggle('active', tab === 'signup');
+      document.getElementById('modal-title').textContent = tab === 'login' ? 'Welcome Back' : 'Create Your Account';
+    }
+    function showResetForm() {
+      document.getElementById('login-form').style.display = 'none';
+      document.getElementById('reset-form').style.display = 'block';
+      document.getElementById('modal-title').textContent = 'Reset Password';
+    }
+
+    // ===== AUTH =====
+    function handleLogin() {
+      const email = document.getElementById('login-email').value.trim();
+      const password = document.getElementById('login-password').value;
+      if (!email || !password) { showToast('Please fill in all fields.'); return; }
+      if (!validateEmail(email)) { showToast('Please enter a valid email.'); return; }
+      // Simulate login
+      const name = email.split('@')[0].charAt(0).toUpperCase() + email.split('@')[0].slice(1);
+      currentUser = { name, email };
+      closeModal();
+      loginSuccess();
+    }
+    function handleSignup() {
+      const name = document.getElementById('signup-name').value.trim();
+      const email = document.getElementById('signup-email').value.trim();
+      const password = document.getElementById('signup-password').value;
+      const terms = document.getElementById('signup-terms').checked;
+      if (!name || !email || !password) { showToast('Please fill in all fields.'); return; }
+      if (!validateEmail(email)) { showToast('Please enter a valid email.'); return; }
+      if (password.length < 8) { showToast('Password must be at least 8 characters.'); return; }
+      if (!terms) { showToast('Please accept the Terms of Service.'); return; }
+      currentUser = { name, email };
+      closeModal();
+      loginSuccess();
+    }
+    function handleReset() {
+      const email = document.getElementById('reset-email').value.trim();
+      if (!validateEmail(email)) { showToast('Please enter a valid email.'); return; }
+      showToast('✉️ Password reset link sent to ' + email);
+      closeModal();
+    }
+    function loginSuccess() {
+      document.getElementById('user-name-display').textContent = currentUser.name;
+      showDashboard();
+      showToast('🎉 Welcome, ' + currentUser.name + '!');
+    }
+    function showDashboard() {
+      allPages.forEach(p => { const el = document.getElementById('page-' + p); if (el) el.style.display = 'none'; });
+      document.getElementById('dashboard-section').style.display = 'block';
+      document.getElementById('profile-section').style.display = 'none';
+      window.scrollTo(0,0);
+    }
+    function logout() {
+      currentUser = null;
+      showPage('home');
+      showToast('You have been signed out.');
+    }
+    function saveProfile() {
+      if (currentUser) {
+        currentUser.name = document.getElementById('profile-name').value;
+        currentUser.email = document.getElementById('profile-email').value;
+        document.getElementById('user-name-display').textContent = currentUser.name;
+        showToast('✅ Profile updated!');
+      }
+    }
+    function validateEmail(e) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e); }
+
+    // ===== FAQ =====
+    function toggleFaq(el) {
+      const item = el.closest('.faq-item');
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(i => {
+        i.classList.remove('open');
+        i.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
+      });
+      if (!isOpen) {
+        item.classList.add('open');
+        el.setAttribute('aria-expanded', 'true');
+      }
+    }
+    document.querySelectorAll('.faq-question').forEach(q => {
+      q.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggleFaq(q); } });
+    });
+
+    // ===== CONTACT FORM =====
+    function submitContactForm() {
+      const name = document.getElementById('contact-name').value.trim();
+      const email = document.getElementById('contact-email').value.trim();
+      const subject = document.getElementById('contact-subject').value.trim();
+      const message = document.getElementById('contact-message').value.trim();
+      if (!name || !email || !subject || !message) { showToast('Please fill in all fields.'); return; }
+      if (!validateEmail(email)) { showToast('Please enter a valid email.'); return; }
+      document.getElementById('form-success').style.display = 'block';
+      ['contact-name','contact-email','contact-subject','contact-message'].forEach(id => document.getElementById(id).value = '');
+      showToast('✅ Message sent successfully!');
+    }
+
+    // ===== TOAST =====
+    let toastTimer;
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      t.textContent = msg;
+      t.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => t.classList.remove('show'), 3500);
+    }
+
+    // ===== CHAT =====
+    function scrollToAnalysis() {
+      showPage('home');
+      setTimeout(() => {
+        const el = document.getElementById('analysis');
+        if (el) el.scrollIntoView({behavior:'smooth'});
+      }, 100);
+    }
+    function autoResize(el) {
+      el.style.height = 'auto';
+      el.style.height = Math.min(el.scrollHeight, 120) + 'px';
+    }
+    function handleChatKey(e) {
+      if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); sendMessage(); }
+    }
+    function addMessage(text, role) {
+      const messages = document.getElementById('chat-messages');
+      const div = document.createElement('div');
+      div.className = 'msg msg-' + (role === 'user' ? 'user' : 'bot');
+      const now = new Date();
+      const time = now.toLocaleTimeString([], {hour:'2-digit',minute:'2-digit'});
+      div.innerHTML = `<div class="msg-bubble">${escapeHtml(text)}</div><div class="msg-time">${time} · ${role === 'user' ? 'You' : 'Athian AI'}</div>`;
+      messages.appendChild(div);
+      messages.scrollTop = messages.scrollHeight;
+    }
+    function showTyping() {
+      const messages = document.getElementById('chat-messages');
+      const div = document.createElement('div');
+      div.className = 'msg msg-bot'; div.id = 'typing-msg';
+      div.innerHTML = '<div class="typing-indicator"><span class="typing-dot"></span><span class="typing-dot"></span><span class="typing-dot"></span></div>';
+      messages.appendChild(div);
+      messages.scrollTop = messages.scrollHeight;
+    }
+    function removeTyping() {
+      const t = document.getElementById('typing-msg');
+      if (t) t.remove();
+    }
+    function addBotMessage(text) {
+      removeTyping();
+      const messages = document.getElementById('chat-messages');
+      const div = document.createElement('div');
+      div.className = 'msg msg-bot';
+      const now = new Date();
+      const time = now.toLocaleTimeString([], {hour:'2-digit',minute:'2-digit'});
+      // Convert **bold** markdown to <strong>
+      const html = text.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>').replace(/\n/g, '<br>');
+      div.innerHTML = `<div class="msg-bubble">${html}</div><div class="msg-time">${time} · Athian AI</div>`;
+      messages.appendChild(div);
+      messages.scrollTop = messages.scrollHeight;
+    }
+    function escapeHtml(t) {
+      const d = document.createElement('div'); d.textContent = t; return d.innerHTML;
+    }
+    async function sendMessage() {
+      const input = document.getElementById('chat-input');
+      const text = input.value.trim();
+      if (!text || isLoading) return;
+      input.value = ''; input.style.height = 'auto';
+      isLoading = true;
+      document.getElementById('send-btn').disabled = true;
+      addMessage(text, 'user');
+      chatHistory.push({ role: 'user', content: text });
+      showTyping();
+      try {
+        const systemPrompt = `You are Athian Zahir Rasyid's empathetic AI mental health advisor. Your role is to:
+- Listen with genuine compassion and without judgment
+- Ask thoughtful follow-up questions to understand the person's situation
+- Offer evidence-based coping strategies (CBT, mindfulness, behavioral activation)
+- Validate emotions before offering advice
+- Always recommend professional help when appropriate
+- ALWAYS provide crisis resources (988, Crisis Text Line: text HOME to 741741) if there is ANY hint of self-harm, suicidal ideation, or emergency
+- Be warm, human, and supportive — not clinical or robotic
+- Keep responses concise and practical (2-4 paragraphs max)
+- Never diagnose conditions
+- You are NOT a replacement for professional mental health care — always say this when relevant
+
+If someone appears to be in crisis, immediately provide: "If you're in immediate danger, please call 988 or text HOME to 741741 right now."`;
+        const response = await fetch('https://api.anthropic.com/v1/messages', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            model: 'claude-sonnet-4-20250514',
+            max_tokens: 1000,
+            system: systemPrompt,
+            messages: chatHistory
+          })
+        });
+        if (!response.ok) throw new Error('API error ' + response.status);
+        const data = await response.json();
+        const reply = data.content && data.content[0] && data.content[0].text ? data.content[0].text : "I'm here for you. Could you tell me a bit more about what you're experiencing?";
+        chatHistory.push({ role: 'assistant', content: reply });
+        addBotMessage(reply);
+        if (currentUser) {
+          const val = parseInt(document.getElementById('dash-convos').textContent) || 0;
+          document.getElementById('dash-convos').textContent = val + 1;
+        }
+      } catch (err) {
+        removeTyping();
+        addBotMessage("I'm here and listening. I'm having a small connection issue right now — could you try sending your message again? If you're in crisis, please call 988 or text HOME to 741741 immediately.");
+      }
+      isLoading = false;
+      document.getElementById('send-btn').disabled = false;
+    }
+
+    // Init
+    showPage('home');
+  </script>
+</body>
+</html>
